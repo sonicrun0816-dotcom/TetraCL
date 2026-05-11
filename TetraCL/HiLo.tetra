@@ -1,0 +1,9 @@
+Frequency.pitch(1100-Hz)
+
+Delay !MS(/1000) To {
+ Frequency.pitch(450-Hz)
+}
+
+Loop for=("Line-1, Line-2" "Infinite")
+
+Function(Call.FrequencySound.Function = Line 1, Line 2)

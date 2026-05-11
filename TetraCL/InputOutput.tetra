@@ -1,0 +1,7 @@
+Input.Box() = UserInput
+
+Print(UserInput)
+
+Function(Call.print.Function = Line-2)
+
+Function(Call.InputBox.Function = Line-1)

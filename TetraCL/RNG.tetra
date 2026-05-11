@@ -1,0 +1,5 @@
+RandomNumber.Generate(1.0-100.0) = "GeneratedNumber"
+ Function(Call.RNG.Function = Line-1)
+  Print("GeneratedNumber")
+..i..("print 'GeneratedNumber'") = 1.0
+Function(Call.Print.Function = Line-4)
